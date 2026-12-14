@@ -1,4 +1,4 @@
-# controlmoto
+# Controle remoto
 
 **Controle TV** — aplicativo Android **criado para controlar Smart TVs Samsung** pela rede local.
 
