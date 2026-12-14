@@ -2,9 +2,11 @@
 
 **Controle TV** — aplicativo Android **criado para controlar Smart TVs Samsung** pela rede local.
 
-Este projeto foi desenvolvido especificamente para televisores **Samsung**: ele usa os protocolos próprios da marca (WebSocket na porta 8002 e API REST na porta 8001), descobre a TV na rede via SSDP e reproduz os comandos do controle remoto Samsung, incluindo a abertura dos aplicativos instalados no aparelho.
+## Sobre
 
-> Requisito: uma TV **Samsung** na mesma rede Wi-Fi, com o controle remoto via rede habilitado.
+Este aplicativo foi **criado especificamente para televisores Samsung**. Ele implementa os protocolos próprios da marca: WebSocket na porta 8002 (`samsung.remote.control`) e API REST na porta 8001, descobre a TV na rede por SSDP/UDP e reproduz os comandos do controle remoto Samsung — incluindo a abertura dos aplicativos instalados no aparelho.
+
+> **Compatibilidade:** Smart TVs **Samsung** na mesma rede Wi-Fi, com o recurso de controle remoto via rede habilitado. Outros fabricantes não são suportados, pois os protocolos e portas são específicos da Samsung.
 
 ## Funcionalidades
 
