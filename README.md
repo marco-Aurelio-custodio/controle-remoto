@@ -1,6 +1,10 @@
-# Controle TV
+# controlmoto
 
-Aplicativo Android para controlar uma Smart TV Samsung pela rede local.
+**Controle TV** — aplicativo Android **criado para controlar Smart TVs Samsung** pela rede local.
+
+Este projeto foi desenvolvido especificamente para televisores **Samsung**: ele usa os protocolos próprios da marca (WebSocket na porta 8002 e API REST na porta 8001), descobre a TV na rede via SSDP e reproduz os comandos do controle remoto Samsung, incluindo a abertura dos aplicativos instalados no aparelho.
+
+> Requisito: uma TV **Samsung** na mesma rede Wi-Fi, com o controle remoto via rede habilitado.
 
 ## Funcionalidades
 
